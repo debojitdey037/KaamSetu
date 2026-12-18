@@ -1,10 +1,18 @@
 # KaamSetu: AI chat-screening for frontline hiring
 
-> **Live demo:** `https://YOUR-PROJECT.vercel.app` · **Portfolio:** `https://yourname.dev` · **Video:** `https://youtu.be/YOUR_VIDEO_ID`
+> **Live demo:** `https://kaam-setu-ruddy-omega.vercel.app/` · **Portfolio:** `https://debojitdey.dev` · **Video:** `https://youtu.be/sBDZ0XoTXW4`
 >
-> _(Replace the three placeholders above before submitting.)_
 
-![Dashboard screenshot](docs/screenshots/dashboard.png)
+<hr>
+Dashboard Screenshot :-
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/5f65d9ae-15fd-4564-b27b-617d0a63dc19"
+    alt="KaamSetu Dashboard"
+    width="100%"
+  />
+</p>
+<hr>
 
 ## Product overview
 
@@ -87,7 +95,7 @@ Deployment steps (Vercel + Supabase + custom domain) are in [`docs/DEPLOY.md`](d
 
 ## Live deployment link
 
-https://YOUR-PROJECT.vercel.app
+https://kaam-setu-ruddy-omega.vercel.app/
 
 ## Future scope
 
