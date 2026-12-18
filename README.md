@@ -4,7 +4,8 @@
 >
 
 <hr>
-Dashboard Screenshot :-
+
+<h1 align="center">📸 KaamSetu Dashboard</h1>
 <p align="center">
   <img
     src="https://github.com/user-attachments/assets/5f65d9ae-15fd-4564-b27b-617d0a63dc19"
@@ -12,6 +13,7 @@ Dashboard Screenshot :-
     width="100%"
   />
 </p>
+
 <hr>
 
 ## Product overview
